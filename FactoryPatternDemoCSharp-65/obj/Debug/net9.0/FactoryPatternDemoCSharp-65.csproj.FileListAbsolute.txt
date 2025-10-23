@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\bin\Debug\net9.0\FactoryPatternDemoCSharp-65.exe
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\bin\Debug\net9.0\FactoryPatternDemoCSharp-65.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\bin\Debug\net9.0\FactoryPatternDemoCSharp-65.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\bin\Debug\net9.0\FactoryPatternDemoCSharp-65.dll
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\bin\Debug\net9.0\FactoryPatternDemoCSharp-65.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\obj\Debug\net9.0\FactoryPatternDemoCSharp-65.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\obj\Debug\net9.0\FactoryPatternDemoCSharp-65.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\obj\Debug\net9.0\FactoryPatternDemoCSharp-65.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\obj\Debug\net9.0\FactoryPatternDemoCSharp-65.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\obj\Debug\net9.0\FactoryPatternDemoCSharp-65.dll
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\obj\Debug\net9.0\refint\FactoryPatternDemoCSharp-65.dll
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\obj\Debug\net9.0\FactoryPatternDemoCSharp-65.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\obj\Debug\net9.0\FactoryPatternDemoCSharp-65.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-65\FactoryPatternDemoCSharp-65\obj\Debug\net9.0\ref\FactoryPatternDemoCSharp-65.dll
